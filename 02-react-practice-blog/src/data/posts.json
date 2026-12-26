@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with HTML",
+    "category": "Web Development",
+    "date": "2026-12-01",
+    "excerpt": "Learn how semantic HTML elements give structure and meaning to a web page.",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 2,
+    "title": "Why CSS Flexbox Matters",
+    "category": "CSS",
+    "date": "2026-12-04",
+    "excerpt": "Explore a simple way to align and distribute elements in a responsive layout.",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript: Variables and Functions",
+    "category": "JavaScript",
+    "date": "2026-12-08",
+    "excerpt": "Understand reusable logic with variables, parameters, return values and functions.",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 4,
+    "title": "Your First React Component",
+    "category": "React",
+    "date": "2026-12-12",
+    "excerpt": "Break a user interface into small reusable pieces with React components.",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 5,
+    "title": "Understanding Props and State",
+    "category": "React",
+    "date": "2026-12-15",
+    "excerpt": "Learn how props pass information and state keeps track of changing data.",
+    "readTime": "7 min read"
+  },
+  {
+    "id": 6,
+    "title": "A Beginner's Guide to GitHub",
+    "category": "Tools",
+    "date": "2026-12-18",
+    "excerpt": "Keep your code organised and share your projects using version control.",
+    "readTime": "4 min read"
+  }
+]
